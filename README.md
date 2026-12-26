@@ -21,7 +21,7 @@ The [in-distribution dataset](https://drive.google.com/drive/folders/1sDlFLWCHNt
 
 ## Usage
 
-The code is in `final_project_model.py`, exported from a Google Colab notebook.
+The code is in `final_project_model.py`.
 
 1. Place the videos in `My Drive/DataSet` and the external images in `My Drive/project/samples`.
 2. Paste the code into a Colab notebook with a GPU runtime and run it.
